@@ -1,0 +1,18 @@
+version: "3.9"
+
+services:
+  java-app:
+    build:
+      context: .
+      dockerfile: Dockerfile.java
+    image: tech-assessment-java:latest
+    container_name: tech-assessment-java
+    tty: true
+
+  csharp-app:
+    build:
+      context: .
+      dockerfile: Dockerfile.cs
+    image: tech-assessment-cs:latest
+    container_name: tech-assessment-cs
+    tty: true
